@@ -323,6 +323,16 @@ p {
   left: 2%;
 }
 
+.badge-four {
+  top: 26%;
+  right: -4%;
+}
+
+.badge-five {
+  bottom: 6%;
+  right: 2%;
+}
+
 .section {
   padding: 6rem 0;
 }
@@ -895,6 +905,10 @@ p {
   }
 
   .badge-two {
+    right: 0;
+  }
+
+  .badge-four {
     right: 0;
   }
 }
